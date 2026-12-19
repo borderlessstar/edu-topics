@@ -1,6 +1,6 @@
-# 今週の教育ニュース候補（2026-12-13 更新）
+# 今週の教育ニュース候補（2026-12-19 更新）
 
-信頼できる媒体（全国紙・NHK・通信社・教育専門紙・官公庁）の直近1週間の記事 25 件。
+信頼できる媒体（全国紙・NHK・通信社・教育専門紙・官公庁）の直近1週間の記事 50 件。
 
 ## 1. ＜主張＞不登校 子供の孤立を放置するな 社説 - 産経ニュース
 媒体：産経新聞　公開日：2026-12-08
@@ -101,3 +101,108 @@ https://news.google.com/rss/articles/CBMic0FVX3lxTFByVzk2RlpjaVdCbTJ0N3NOZlJENk1
 ## 25. IB教育の「振り返り」を考える…文科省セミナー1/30 - リセマム
 媒体：リセマム　公開日：2026-12-09
 https://news.google.com/rss/articles/CBMiZkFVX3lxTE53R2x3R0RaOXpHR3h5dzJfTkx2cXZzSE5KVnloRW9XR3dVRmRyMWszNFM3NHRleW9ZNlhjbXFaTVI3QWsycWlUQU5nMnFWT1prdlR6UUJoRktQZzFBcWpLQnB0Vnlydw?oc=5
+
+## 26. 中高一貫校で不登校、公立高美術科とNZの高校経て筑波大学に入学するまで - 日本経済新聞
+媒体：日本経済新聞　公開日：2026-12-14
+https://news.google.com/rss/articles/CBMibEFVX3lxTE1GdHViZnUtT1BCUExMenZLQWFaaUpKODFaSGlGVTdfTmF4eE1ValM4WDBkNFNiblI4VnVnREpiZWVyU0pUX0tsUTllelpPNkYtaEllT0l3X3Z4MkJIcGh6S0tkVGczVF9xcFAxRw?oc=5
+
+## 27. 「不登校は35万9000人」なのか? 数字の向こうに見える謎 - 毎日新聞
+媒体：毎日新聞　公開日：2026-12-19
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LYlJ5WjN3VjZCanZaS2tHNXk2RzZETjJ4VjFNX1JvcmJRSGtpa3pwOWducHMtSUVCX2xhNFJNVzB6U2ZENVk2c0c0cFVSMnJWQnp1ZWJCYVMzczUtYmg0RXQtdjg4TEQ3?oc=5
+
+## 28. 子の不登校で「仕事に集中できず」4割超…サイボウズ調査 - リセマム
+媒体：リセマム　公開日：2026-12-16
+https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UUjEzV01iemFVSVpBbUl0em1oeTZKdE0tUFdnYTlWQnFMYlRiSU5FekE3cjh2SFVoMmJZOUtEdEs0aDBVbW1qTC01TC01MVgtaG9xclFsb3RnZHQ2?oc=5
+
+## 29. 「夜は地獄だった」 不登校、孤独だった女性が生み出した「おばけ」 [東京都] - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-15
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HXzhJUXVnQ1JZdVBSNk1wWXdZcUs3TENUcm1GbndmYzNXQnN2aDhTY2NQcGZEZGk1RF9hajdoQ25kTkJqQlIxbFhZS29yV2lFQmpqdXR0djdfTk9uT3lPY2VSSzg1V00?oc=5
+
+## 30. 福山で特別支援学校の求人フェア 40人が教育のやりがい学ぶ - 47NEWS
+媒体：共同通信（47NEWS）　公開日：2026-12-13
+https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mOFhPekFUZ0kwSzcyMjZ4NmYyRl9zYUcyODdVclp2aXU5WFNaakNhb2NLRHpSS1lzRFNudGhOUURpRTN0d0FLNExwOA?oc=5
+
+## 31. 立ち遅れる学習障害の支援 多様性の包摂は合理的配慮から - 教育新聞
+媒体：教育新聞　公開日：2026-12-15
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GZmp2LVo2M21CWnZmdWZHdDFvU1JKUTV3M0Y4QndIMEphMHlrQlRLZndoVEItQVJEQld5RzVOeVN3enVwTTJHWnpzdWcwV0pkY3l3WmlB?oc=5
+
+## 32. 発達障害の子への支援策 池辺直孝氏 - 日本経済新聞
+媒体：日本経済新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMibEFVX3lxTE1tRUpxT2VtcTZ1cGY4NjRjaGJ5Z1NEcGJHWktrdUhnUEVwZ0dNR29NMlVHSTN1ZF9nc3hfLThmeVhYZXZGWmxlU0YwU0Fja1d0VnNxX1IzMFQ5RjFQTmlIY2NINWFEMWZyLXg3VA?oc=5
+
+## 33. 広島県立三原特別支援学校大崎分教室が博報賞受賞、盈進中学校の上山教諭も奨励賞 - 47NEWS
+媒体：共同通信（47NEWS）　公開日：2026-12-14
+https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wWFpfNkFKQU5XMVF3OVcxdnFWQ2ZDeURNY0xFWmtIdXNnMmg1S1pxVXVud2xXOFpYTE1FWlBGejdvbkFGU3p3cmZTZw?oc=5
+
+## 34. 長崎県内公立校25年度調査、いじめ件数過去最多3946件 教員ら積極認知、前年度比1.5倍急増 - 西日本新聞me
+媒体：西日本新聞　公開日：2026-12-15
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE40dlQ1TFNnc0RVaFd2NTh1empxLTVDLWFLaDdMb1dIQnhNMXY2NThHTXNfSkRnZHVCQlNJYkNIeFpUTzluUUZrS0NXdHFZdlFBWk42YjRn?oc=5
+
+## 35. 愛知県江南市立中、「重大事態」再調査開始から約1年 今なお続くいじめ後遺症、「事実突き止め公に」 - 中日新聞Web
+媒体：中日新聞　公開日：2026-12-17
+https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYNlNJNFBXUzRDZWY0QnBLMFdZTE5NUDdUaVoxVkxTMHAtbkhUQUZRbU1LUDF6WXdXX1VjU2ZMbm53c01VQ2g2SndXRGt1Y01yalRaNg?oc=5
+
+## 36. 教員の救急搬送事例は複数回 京都の中学校、警察OBの見回り始まる [京都府] - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-17
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sa1NtY1NDWHlsVGg3VmlNLVU5U05rRTJJRS1mR2NJdjdmYVdpVmE5T0lzanhQUXJSMW55Mi1OZHFRY0t2aDduYnBGY19ZdWVYTFctSDB2cFplWVVSU25OWEJjYlJKaXc?oc=5
+
+## 37. 秋田市立中学校での「いじめ重大事態」 被害生徒の母親が第三者の再調査要望 - 47NEWS
+媒体：共同通信（47NEWS）　公開日：2026-12-17
+https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HOXhocFBGUkZ0OUVPbWl3M2s0RE1WRHhDMnNEVWlzOVNKaF9fT1V4QXp5dzhESXlTSFZjeEw3OWFvQ21UdXBPXzdfaw?oc=5
+
+## 38. 教員による盗撮画像共有事件、岡山の元教員に実刑判決 全員有罪に - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-17
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wWFc3ZGdOdTNZMUg0eVVhbmJiSGFiRDFrcWtvMXJtWWg2TUtOVm5GX2dBLWZUTXptUTRlY2o5YkRZMnRCZzdIUDZxU3pjdjZjbEkzRWxHOGpWekkxS0h3ZnNEQWw4ZjA?oc=5
+
+## 39. 岡山の元小学校教諭に実刑判決 盗撮教員グループ事件 - NHKニュース
+媒体：NHK　公開日：2026-12-17
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUWMtak1xUTluWHZmUUFMZm1RWEQ4bmw5YW1IMWRqUWltQ1BHNmZJN0VwbXhhbHdTdHl5VElGdG9aRjJhZlN5UmVtalNEWUo5LVNTTlVqalREYThBRjJ3?oc=5
+
+## 40. 勤務する中学で生徒にわいせつ、女性教諭免職 栃木県教委、飲酒運転の小学教諭も - 産経ニュース
+媒体：産経新聞　公開日：2026-12-16
+https://news.google.com/rss/articles/CBMidkFVX3lxTFBFRFFpbTRsZGxyZUJOZnU0RVBJalZJamM5czNQcnkwenBtZnloUy1vRFdBNTg3U2FKYVEzWlltRmo4alBaTFZSX1NIZEpNcEZsSkNCS3VidHN6TEJHVXl4RDMtZmJGTnBDaWlLM1pUYVg1cTJPaGc?oc=5
+
+## 41. 休めない教員、校長は「覚悟しているはず」 給食や掃除で消える休憩 - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RY1BBU3VEQWdzNXYwcEV5eF9STGxCUERjeXgzS0Rab3VhTWhzbGotZFluUVFBSTdCTzVDeDV4enJpN0g4QXhJeE91dGlqUWpReUJEblUyaXBBdC1BZGtiVGN5UmMzLWs?oc=5
+
+## 42. 日本版DBS、新システム関連に計約101億円 こども家庭庁予算案 - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84c2RsT1RLWk5YdFJuMzB2c2pWZ0RCZUp5NGpEUFBwRGk4djFOaDZVcWZWTjhhQlZjNWNsVnZ0Vjk5cU8zZmJIcGVyVXVobzBqd3ExZThZWWpHMVdxWGUtLWN4WHNPdG8?oc=5
+
+## 43. システムに脆弱性の日本版DBS、2次補正で開発費 こども家庭庁 - 日本経済新聞
+媒体：日本経済新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMibEFVX3lxTE9Lb3FwU2dTbm9TQjJiNUNaOXZJVzVEMFoySXJPR3o1cXpGWDk2WUt0NW1kd2ZCSGpHVHp2S0lfQUZvaTFsNjBldk5MTDVpSE9yS3AyX3ZBMnpOZ0hia1JLbXlVeFNadVpUaEVUMA?oc=5
+
+## 44. 子どものネット制限めぐり二つの「ロー」 年齢で一律規制しないわけ - 朝日新聞
+媒体：朝日新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52cWVZamo2RlppU0VIMW1vZzdRWXFjQWFkXzRUTEhhQTc2T25SM3VJOG5KMVVRMlIzQTJ1QUd1VDJTZE9ObzdpSTd6OHE1akpxTVdFTFVodVFfWjlYZXhGLW44alBJcjA?oc=5
+
+## 45. 子どもSNS「一律制限」見送り、年齢ごとの機能制約に軸 最終報告案 - 日本経済新聞
+媒体：日本経済新聞　公開日：2026-12-18
+https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTHBzRFNiODhKc1EteXhidUtzbmRCa0ZqQ0tjdXRrX1JWV3NMQVgzcEtzZWRpWlFlaFdvRHhvTjRFMEg1Rk1vM1FSaGE0bElHMmhWQlJDSWxuWDUycnd0dFdBWV9FNEtQZktVUA?oc=5
+
+## 46. 移民と社会：外国人が6割超　夜間中学が担う日本語教育　教員の負担重く | 毎日新聞
+媒体：毎日新聞　公開日：2026-12-17
+「難しいの反対は？」 教師が問いかけると、6人の生徒が声を合わせて「やさしい」と答える。 大阪府泉佐野市立佐野中学校夜間学級の日本語初心者向けクラスの授業風景だ。 佐野中夜間学級では日本人3人のほか、中国人32人、ネパール人9人、ブラジル人
+https://mainichi.jp/articles/20261215/k00/00m/040/153000c
+
+## 47. 休めない教員、校長は「覚悟しているはず」　給食や掃除で消える休憩：朝日新聞
+媒体：朝日新聞　公開日：2026-12-18
+公立学校の教員が、労働基準法で定められた「休憩時間」を取れていない――。そんな実態が、各地の地方議会で明らかになりつつある。ただ、現場の教員には打つ手がなく、国に改善に向けた議論を主導するよう求める…
+https://www.asahi.com/articles/ASVDG2D0NVDGPLXB007M.html
+
+## 48. 京都市の中学校「生徒暴力」で校長「出席停止は抜いたら終わり」　問題行動抑えられなかった要因は｜京都新聞デジタル　京都・滋賀のニュースサイト
+媒体：京都新聞　公開日：2026-12-17
+京都市の市立中で生徒による暴行・暴言や授業妨害などの不適切行為によって複数の教員が退職・長期休養している問題で、市立中の校長が１６日、京都新聞社の取材に応じた。「現場で頑張ってくれている教職員のサポート体制をきちんと取れず、申し訳なく思う」
+https://www.kyoto-np.co.jp/articles/-/1845688
+
+## 49. 同志社国際高校「学内独自調査」資料、捜査機関が押収か　保護者説明会で遺族らに伝える
+媒体：産経新聞　公開日：2026-12-16
+沖縄県名護市辺野古沖で船2隻が転覆し、同志社国際高校（京都府京田辺市）2年の武石知華さん＝当時（17）＝ら2人が死亡した事故を受け、同校が独自にまとめた内部調査資料の草案が捜査機関に押収されていたことが16日、分かった。学校側から説明を受け
+https://www.sankei.com/article/20261216-O67ERBUYUNO37D3BV3DTQYTRLQ/
+
+## 50. 京都市の中学校「助けて」教員訴えも管理職は対策とらず　他クラス侵入、スマホ動画、飲食を事実上容認｜京都新聞デジタル　京都・滋賀のニュースサイト
+媒体：京都新聞　公開日：2026-12-15
+京都市立中で生徒による暴行・暴言や授業妨害などの不適切行為によって、複数の教員が退職・長期休養している問題で、４月以降、複数の教員が加害生徒への指導強化や指導方針を確立するよう繰り返し訴えたにもかかわらず、管理職らが抜本的な対策をとっていな
+https://www.kyoto-np.co.jp/articles/-/1844223
